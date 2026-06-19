@@ -1,3 +1,3 @@
 # C11C-DrawPlay Git Collaboration Assignment
-## Adam Martin and Chiu Jing Chun
+## Adam Martin and Eleanor Chiu
 ## CSCI 306 Summer 2026

@@ -1,3 +1,7 @@
+Gitlog for C11C-DrawPlay
+CSCI 306 Summer 2026
+Adam Martin And Eleanor Chiu
+
 commit 9d3f89d0add67ab27f1a8e194a5081cbfb78a383
 Author: adam <adammichaelm.p@gmail.com>
 Date:   Fri Jun 19 10:04:13 2026 -0600
