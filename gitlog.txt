@@ -1,0 +1,35 @@
+commit 9d3f89d0add67ab27f1a8e194a5081cbfb78a383
+Author: adam <adammichaelm.p@gmail.com>
+Date:   Fri Jun 19 10:04:13 2026 -0600
+
+    Changed cat message
+
+commit d3de404eea94f81f04b03c031e64195ba506cd05
+Author: JCEleanor <crcky4826@gmail.com>
+Date:   Thu Jun 18 00:17:32 2026 -0600
+
+    update head dimension from 100 to 90
+
+commit 98fe2046f9862cbab82f114fae4532a0345877b8
+Author: JCEleanor <crcky4826@gmail.com>
+Date:   Thu Jun 18 00:16:25 2026 -0600
+
+    update eye height from 20 to 18
+
+commit a364af0783dd53a617edc331cd8b5c4e0b449ea3
+Author: JCEleanor <crcky4826@gmail.com>
+Date:   Thu Jun 18 00:16:06 2026 -0600
+
+    update eye width from 10 to 8
+
+commit 5715006638014a60faa03af1c5ef6a1f5109de2e
+Author: adam <adammichaelm.p@gmail.com>
+Date:   Wed Jun 17 22:00:10 2026 -0600
+
+    readme.md
+
+commit 1cbb744012f15912c2b2815076b15e50b0d6cffa
+Author: adam <adammichaelm.p@gmail.com>
+Date:   Wed Jun 17 21:52:36 2026 -0600
+
+    Initial commit
